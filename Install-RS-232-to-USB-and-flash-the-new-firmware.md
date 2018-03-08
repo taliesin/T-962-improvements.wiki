@@ -26,7 +26,7 @@ to lead the cable through the sheet metal. To improve the overall visual experie
 
 Wire the other end to the board. Note, that if it needs  an additional 3.3V pin, one could go for the large via next to the microprocessor.
 
-![ISP connector](images/ISPcon.jpg)
+![ISP connector](images/ISPcon.jpeg)
 
 NOTE: Most USB-cable supplies 5V or 3.3V, this is not needed here!
 
