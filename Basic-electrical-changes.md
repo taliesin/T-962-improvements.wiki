@@ -1,4 +1,4 @@
-#### The schematics
+### The schematics
 
 T962_schematic for the T962A (which has no onboard Triac)
 
@@ -7,15 +7,15 @@ There are (still) some errors in the schematic:
 * The simple switcher LM2575 is drawn wrong (output on the swichting node).
 * Vref (pin 63) of the uP is connected to 3.3V (directly)
 
-#### Improve the main earth connection
+### Improve the main earth connection
 
 See video in 1. Mechanical Changes
 
-#### Make the system cooling fan switchable
+### Make the system cooling fan switchable
 
 The system cooling fan is rather loud. So make it switchable by software. The pin used is GPIO0.25 connected to a via AD0 left to the microcontroller, best using a FET (like the Si2302 and a 10k pulldown resistor on its gate). See 'Improve power board' below for details.
 
-#### Fix floating inverters and increase opto-coupler drive current
+### Fix floating inverters and increase opto-coupler drive current
 
 The 74hc04 below the bridge rectifier has floating pins, so Pin 1 and 3 would need pulldups to 3.3V (nearby large via), pin5 should be connected to 4, but ...
 
@@ -30,7 +30,7 @@ To improve the driving current (using the original MOC3021):
 * replace R6 and R8 by 220 Ohm resistors (delivering about 15mA)
 * place 2 N-channel MOSFets (e.g. Si2302), like so:
 
-./pasted_image001.png
+---> image missing
 
 Using a MOC3083 (zero-crossing) instead, a driving resistor of 680Ohm will do. This will reduce EMI.
 
@@ -38,7 +38,7 @@ TAKE CARE: Using FETs instead of the inverter needs a SW-change!
 
 PMW drive is currently inverted, change this to non-inverted, this needs to be done in io.c (Set_Heater(), Set_Fan()).
 
-#### Improve power board
+### Improve power board
 
 The heaters draw up to 600W (max.) which is approx. 2.6 Arms, the triac used is a BT139, with a Vdrop typ. 1.2V,
 this leads to approx. 3.1W of dissipated power, the heat sink (sized 2cm x 3cm) should have about 10K/W + 1.7K/W (half cycle Rth-j-mb) ~ 12K/W, which leads to a temperature rise of 40K! With Tjmax=125°C this ok for Tamb < 85°C.
