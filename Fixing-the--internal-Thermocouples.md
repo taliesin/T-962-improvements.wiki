@@ -9,14 +9,16 @@ Additionally thermocouples are twisted at the junction and positioned incorrectl
 
 This is what we want ...
 
----> image missing
+[[https://github.com/taliesin/T-962-improvements.wiki/images/thermocouple.png|alt=thermocouple]]
 
 * remove the thermocouples from their tubes
 * untwist carefully
 
 ### Add cold junction compensation
 
----> image missing
+The proposed method:
+
+[[https://github.com/taliesin/T-962-improvements.wiki/images/CJ_orig.png|alt=cj_orig]]
 
 This is not perfect for 2 reasons:
 * it uses parasitic mode (for parasite power Maxim specifies a 'strong' pullup) and there is no real reason for using this mode!
@@ -27,7 +29,7 @@ So:
 * lay the TO-92 housing flat onto the PCB (flat side down), putting some thermal grease underneath
 * put the pullup resistor (4.7k, 0805) across C20-R2 and short R2, this way pin 3 of U6 can be used to directly connect DQ pin of the DS18B20 to it (no wire needed).
 
----> image missing
+[[https://github.com/taliesin/T-962-improvements.wiki/images/DS18B20.png|alt=DS18B20]]
 
 This is a somewhat strange setup as the DS18B20 is powered from 5V here, but has a pullup to 3.3V.
 
