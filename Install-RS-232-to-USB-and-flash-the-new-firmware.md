@@ -42,11 +42,10 @@ Simply clone the git rep for the firmware under https://github.com/UnifiedEngine
 
 Under Linux use 'lcp2isp' as in http://sourceforge.net/projects/lpc21isp/, the sourceforge sources are a tar archive, so I suggest:
 
-# tar xvf lpc21isp_197.tar.gz
-# cd lpc21isp_197
-# git init; git add .; git commit -m "as downloaded"
-# make
-
+    $ tar xvf lpc21isp_197.tar.gz
+    $ cd lpc21isp_197
+    $ git init; git add .; git commit -m "as downloaded"
+    $ make
 
 #### Flash the new firmware the first time
 
@@ -66,8 +65,8 @@ for a nice description on how to do this.
 
 To test the connection use:
 
-# ./lpc21isp -detectonly /dev/ttyUSB0 57600 11059
+    $ ./lpc21isp -detectonly /dev/ttyUSB0 57600 11059
 
 and program it using
 
-# ./lpc21isp -hex build/T-962-controller.hex /dev/ttyUSB0 57600 11059
+    $ ./lpc21isp -hex build/T-962-controller.hex /dev/ttyUSB0 57600 11059
