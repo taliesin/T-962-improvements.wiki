@@ -2,7 +2,7 @@
 
 Buy one like this:
 
------> image missing
+![USB to RS232 converter](images/USB_RS232.png)
 
 Follow the instruction:
 
@@ -18,23 +18,24 @@ Open the case (carefully) and set the jumper to 3.3V if you need a 3.3V power su
 
 As the simplest mounting option drill a 10mm hole into the top part of the housing (right next to the fan). Use this side because this the lower voltage end of the components, use one of these feedtroughs
 
-----> image missing
+![Feed through](images/feedthrough.png)
 
 to lead the cable through the sheet metal. To improve the overall visual experience one could add some kind of cable holder ...
 
-----> image missing
+![Cable holder](images/holder.png)
 
 Wire the other end to the board. Note, that if it needs  an additional 3.3V pin, one could go for the large via next to the microprocessor.
-NOTE: The USB-cable supplies 5V or 3.3V, this is not needed here!
 
-----> image missing
+![ISP connector](images/ISPcon.jpg)
+
+NOTE: Most USB-cable supplies 5V or 3.3V, this is not needed here!
 
 On my USB-RS232 the wire colours are:
 
-BLACK = GND → GND
-GREEN = TXD (output) → RXD
-WHITE = RXD (input) → TXD
-RED = VCC  (5V or 3.3V) → leave unconnected
+    BLACK = GND → GND
+    GREEN = TXD (output) → RXD
+    WHITE = RXD (input) → TXD
+    RED = VCC  (5V or 3.3V) → leave unconnected
 
 #### Build the firmware and possibly lcp2isp
 

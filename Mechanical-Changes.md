@@ -7,7 +7,7 @@ Part of this is taken from https://www.ka4designs.com/hacking-a-reflow-oven/
 * use cold spray to let it break off easier
 * none of the connectors would fall off easily, except maybe the keyboard connector
 
----> image missing here
+![Removed hot glue](images/hot_glue.png)
 
 ### Remove the masking tape and replace with Kapton
 

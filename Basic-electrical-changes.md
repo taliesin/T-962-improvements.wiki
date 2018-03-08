@@ -9,7 +9,7 @@ There are (still) some errors in the schematic:
 
 ### Improve the main earth connection
 
-See video in 1. Mechanical Changes
+See video in 'Mechanical Changes'
 
 ### Make the system cooling fan switchable
 
@@ -30,7 +30,7 @@ To improve the driving current (using the original MOC3021):
 * replace R6 and R8 by 220 Ohm resistors (delivering about 15mA)
 * place 2 N-channel MOSFets (e.g. Si2302), like so:
 
----> image missing
+![Use FETs](images/USE_FET.png)
 
 Using a MOC3083 (zero-crossing) instead, a driving resistor of 680Ohm will do. This will reduce EMI.
 
