@@ -9,7 +9,7 @@ Additionally thermocouples are twisted at the junction and positioned incorrectl
 
 This is what we want ...
 
-[[https://github.com/taliesin/T-962-improvements.wiki/images/thermocouple.png|alt=thermocouple]]
+![Thermocouple](wiki/images/thermocouple.png)
 
 * remove the thermocouples from their tubes
 * untwist carefully
