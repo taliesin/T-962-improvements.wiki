@@ -9,11 +9,10 @@ Follow the instruction:
 > Hinweis: nach dem Einstellen von 3,3 V und 5,0 V Ausgang (Dies ist an den Mikrocontroller Stromversorgung, keine
 Notwendigkeit, die Maschine zu aktualisieren) Bitte legen Sie die kleine Platte ziehen Sie aus dem Computer setzen Sie den Jumper zu nehmen, tun nicht geladen, um Schäden am Gerät zu vermeiden.
 
-Which would be an extreme form of Chinglish if it weren't some randomized assorting of German words.
-
-What it really means:
+Which would be an extreme form of Chinglish if it weren't some randomized assortment of German words. It really means:
 Open the case (carefully) and set the jumper to 3.3V if you need a 3.3V power supply output. Do so with valid ESD protection.
-NOTE: Most USB-cables **provide** 5V or 3.3V, this is not needed here. But always turn on the T-962 on before connecting the USB-cable to avoid some sort of supply over the TX pin.
+
+Most USB-cables **provide** 5V or 3.3V, this is not needed here. But always turn on the T-962 on before connecting the USB-cable to avoid some sort of supply over the TX pin.
 
 #### Install the cable
 
