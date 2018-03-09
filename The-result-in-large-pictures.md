@@ -25,6 +25,7 @@
 The heatsink is slanted on purpose, to improve its distance to mains line!
 These fixes are done her:
 * removed trim potentiometers -> replaced by fixed value (selected 0.1%) resistors (gain=222.2)
+* replaced TLC27L2 with OPA2333
 * turned TC connector
 * CJ compensation DS18B20 (face down on the PCB)
 * secondary heater PWM taken from P0.7, 5V and GND taken from empty connector pins next to the TC connector.
