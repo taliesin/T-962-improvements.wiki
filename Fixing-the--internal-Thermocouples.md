@@ -41,8 +41,8 @@ This is not a problem for several reasons:
 
 To fix the offset problem use a better opamp, like the OPA2333 (10µV offset, zero drift → less than 0.25°C offset error).
 
-The amplification in the original design is set to around 80, the ADC values in the original software are shifted to the left (dividing it by 2) and taking the value as °C (41.276µV/K). This is of course a pretty bad decisision
-as it reduces resolution for 300°C to about 1V or 310/1024 LSBs. Setting the amplication to >220 makes it a
+The amplification in the original design is set to around 80, the ADC values in the original software are shifted to the left (dividing it by 2) and taking the value as °C (41.276µV/K). This is of course a pretty bad decision
+as it reduces resolution for 300°C to about 1V or 310/1024 LSBs. Setting the gain to >220 makes it a
 lot better and is safe for up to 350°C.
 
 So:
