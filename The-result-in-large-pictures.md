@@ -29,7 +29,7 @@ These fixes are done her:
 * CJ compensation DS18B20 (face down on the PCB)
 * secondary heater PWM taken from P0.7, 5V and GND taken from empty connector pins next to the TC connector.
 * 1-wire rewired to P0.5, pin 29 (the picture shows a short to pin 28 which is not too problematic but was fixed later)
-* Inverter (74hc04) removed an replaced by 2 NMOS Fets, driving resistors changed
+* Inverter (74hc04) removed and replaced by 2 NMOS Fets, driving resistors changed
 * MOC3021 replaced with MOC3083 (on sockets)
 * R16 removed and shorted
 Not visible here is the isolating spacer between the bottom heatsink (replaced with a larger one) and the top heatsink (the original one). It holds the new PCB in place.
